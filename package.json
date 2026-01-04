@@ -1,0 +1,17 @@
+{
+  "name": "sesion1-w2",
+  "version": "1.0.0",
+  "description": "",
+  "main": "index.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "type": "commonjs",
+  "dependencies": {
+    "node-js": "^1.0.0",
+    "swiper": "^12.0.3"
+  }
+}

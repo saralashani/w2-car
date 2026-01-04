@@ -1,0 +1,102 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Document</title>
+  <link rel="stylesheet" href="./css/main.css">
+  <link rel="stylesheet" href="./swiper/swiper-bundle.min.css">
+</head>
+<body>
+  
+<div class="parent">
+
+
+  <input type="radio" name="show" id="show">
+  <input type="radio" name="show" id="close"> 
+
+
+  <label for="show">
+    
+    <svg xmlns:xlink="http://www.w3.org/1999/xlink" xmlns="http://www.w3.org/2000/svg"   fill="black" viewBox="0 0 24 24" class="h-6 w-6 text-neutral-800" data-sentry-element="svg" data-sentry-source-file="Menu.tsx" data-sentry-component="SvgMenu" width="30"  height="30" ><path fill="#262626" d="M21 7.75H3c-.41 0-.75-.34-.75-.75s.34-.75.75-.75h18c.41 0 .75.34.75.75s-.34.75-.75.75M21 12.75H3c-.41 0-.75-.34-.75-.75s.34-.75.75-.75h18c.41 0 .75.34.75.75s-.34.75-.75.75M21 17.75H3c-.41 0-.75-.34-.75-.75s.34-.75.75-.75h18c.41 0 .75.34.75.75s-.34.75-.75.75" data-sentry-element="path" data-sentry-source-file="Menu.tsx"></path></svg></label>
+
+  <div class="menu">
+
+    <label for="close">&times;</label>
+ 
+
+
+    <div class="item-Menu"><a href="">home</a></div>
+    <div class="item-Menu"><a href="">about</a></div>
+    <div class="item-Menu"><a href="">gallery</a></div>
+    <div class="item-Menu"><a href="">contact</a></div>
+  </div>
+
+ 
+</div>
+
+<div class="slider">
+
+
+   <!-- Swiper -->
+   <div class="swiper mySwiper">
+    <div class="swiper-wrapper">
+      <div class="swiper-slide"><img src="./image/118050.png" alt=""></div>
+      <div class="swiper-slide"><img src="./image/splashpage.webp" alt=""></div>
+      <div class="swiper-slide"><img src="./image/118050.png" alt=""></div>
+
+    </div>
+    <div class="swiper-button-next"></div>
+    <div class="swiper-button-prev"></div>
+    <div class="swiper-pagination"></div>
+  </div>
+
+</div>
+
+
+
+<div class="pro">
+  <div class="product-Item">
+    <img src="./image/splashpage.webp" alt="">
+    <h1>car</h1>
+    <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Temporibus repellendus voluptatum molestiae illum deleniti totam quia doloribus quaerat, placeat eligendi enim, sed rem aliquam, explicabo reprehenderit fugiat maiores quidem nam.</p>
+  </div>
+  <div class="product-Item">
+    <img src="./image/118050.png" alt="">
+    <h1>car</h1>
+    <p>Error, itaque molestiae temporibus quidem cupiditate est aut, fuga quae culpa dolor nihil rem. Veniam, ipsa unde eveniet commodi tempora doloremque quos, alias rerum aperiam enim, reiciendis eligendi provident odio.</p>
+  </div>
+  <div class="product-Item">
+    <img src="./image/118050.png" alt="">
+    <h1>car</h1>
+    <p>Minus velit minima architecto beatae tempora consequatur dolorum voluptatem eum delectus explicabo dignissimos, possimus officiis magnam facere molestiae laboriosam expedita nihil rerum error nisi aspernatur itaque! Pariatur optio aliquid fugiat.</p>
+  </div>
+  <div class="product-Item">
+    <img src="./image/118050.png" alt="">
+    <h1>car</h1>
+    <p>Modi velit, alias minus, consequuntur minima dignissimos sed dolorum possimus id quis incidunt quos, omnis cum odit facere corrupti in veritatis aut nam voluptas pariatur? Cumque, reprehenderit. Voluptate, magnam excepturi.</p>
+  </div>
+</div>
+
+<script src="./swiper/swiper-bundle.min.js"></script>
+
+<script>
+  var swiper = new Swiper(".mySwiper", {
+    spaceBetween: 30,
+    centeredSlides: true,
+    autoplay: {
+      delay: 2500,
+      disableOnInteraction: false,
+    },
+    pagination: {
+      el: ".swiper-pagination",
+      clickable: true,
+    },
+    navigation: {
+      nextEl: ".swiper-button-next",
+      prevEl: ".swiper-button-prev",
+    },
+  });
+</script>
+</body>
+</html>

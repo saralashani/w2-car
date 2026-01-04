@@ -1,0 +1,35 @@
+
+@import url(../media/xs.css) screen and (min-width:0px) and (max-width:567px);
+@import url(../media/sm.css) screen and (min-width:568px) and (max-width:768px);
+@import url(../media/md.css) screen and (min-width:768px) and (max-width:992px);
+@import url(../media/lg.css) screen and (min-width:992px) and (max-width:1200px);
+@import url(../media/xl.css) screen and (min-width:1200px) and (max-width:1400px);
+@import url(../media/xxl.css) screen and (min-width:1400px);
+
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+
+.swiper {
+    width: 100%;
+    height: 300px;
+  }
+
+  .swiper-slide {
+    text-align: center;
+    font-size: 18px;
+    background: #444;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+  }
+
+  .swiper-slide img {
+    display: block;
+    width: 100%;
+    height: 300px;
+    object-fit: cover;
+  }
